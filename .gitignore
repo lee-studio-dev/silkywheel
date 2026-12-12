@@ -1,0 +1,19 @@
+# .NET build artifacts
+bin/
+obj/
+publish/
+publish-standalone/
+dist/
+setup/payload/*.exe
+
+# IDE & user files
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+
+# Local logs & test output
+*.log
+setup-error.txt
+selftest-cfg/
